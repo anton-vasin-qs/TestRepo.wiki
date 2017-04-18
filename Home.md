@@ -1,2 +1,1 @@
-Welcome to the TestRepo wiki!
-Edit test
+Wiki text
